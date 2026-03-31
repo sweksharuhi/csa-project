@@ -1,0 +1,32 @@
+# requirements.txt
+# ─────────────────────────────────────────────────────────────
+# Text Summarizer AI — Python Dependencies
+# ─────────────────────────────────────────────────────────────
+#
+# GOOD NEWS: This project uses ZERO external libraries!
+#
+# All modules used are part of Python's Standard Library:
+#   - tkinter   → GUI framework (built into Python)
+#   - re        → Regular expressions for text processing
+#   - heapq     → Efficient "top N" selection
+#   - sys       → System utilities
+#   - os        → File/path operations
+#
+# Simply install Python 3.7+ and you're ready to go!
+#
+# ─────────────────────────────────────────────────────────────
+# OPTIONAL UPGRADES (for future enhancements):
+# ─────────────────────────────────────────────────────────────
+#
+# If you want to upgrade to transformer-based summarization:
+#   pip install transformers torch
+#   pip install sentencepiece
+#
+# If you want NLTK-based summarization:
+#   pip install nltk
+#
+# If you want spaCy-based summarization:
+#   pip install spacy
+#   python -m spacy download en_core_web_sm
+#
+# ─────────────────────────────────────────────────────────────
