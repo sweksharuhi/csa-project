@@ -3,8 +3,6 @@
 A beginner-friendly Python project that summarizes text using **frequency-based extractive summarization**.
 This application provides both a **GUI (Tkinter)** and a **Terminal (CLI)** interface.
 
----
-
 ## 🚀 Features
 
 - 🖥 GUI-based application (Tkinter)
@@ -14,8 +12,6 @@ This application provides both a **GUI (Tkinter)** and a **Terminal (CLI)** inte
 - 📋 Copy summary option
 - 🧹 Clear input/output option
 - ⚡ Fast and works offline
-
----
 
 ## 📁 Project Structure
 
@@ -28,18 +24,10 @@ text_summarizer_ai/
 │── requirements.txt ← Dependencies
 │── README.md ← Project documentation
 
----
-
 ## ⚙️ Requirements
 
 - Python 3.7 or higher
 - Required libraries:
-
-```bash
-pip install -r requirements.txt
-```
-
----
 
 ## ▶️ How to Run
 
@@ -54,16 +42,11 @@ python gui_app.py
 ```bash
 python terminal_app.py
 ```
-
----
-
 ## 🧪 Example Input
 
 ```
 Artificial Intelligence is transforming the modern world. It is widely used in healthcare, education, and business. AI helps machines learn from data and improve decision-making. However, it also raises concerns about privacy and job loss. Therefore, AI must be used responsibly.
 ```
-
----
 
 ## 🧠 How It Works
 
@@ -74,15 +57,11 @@ This project uses **extractive summarization**, which means:
 - Selects the most relevant sentences
 - Generates a concise summary
 
----
-
 ## ⚠️ Limitations
 
 - Works best with multi-sentence input
 - Cannot summarize a single sentence effectively
 - Does not generate new sentences (not abstractive AI)
-
----
 
 ## 🔮 Future Improvements
 
@@ -91,13 +70,11 @@ This project uses **extractive summarization**, which means:
 - Improve UI/UX design
 - Add support for PDF/DOCX files
 
----
-
 ## 👨‍💻 Author
 
-Your Name
+Sweksha Ruhi
 
----
+Btech cse
 
 ## 📌 Note
 
