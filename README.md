@@ -28,7 +28,17 @@ text_summarizer_ai/
 
 - Python 3.7 or higher
 - Required libraries:
-
+  1) nltk (Natural Language Tool Kit)
+  2) sumy
+  3) gensim
+  4) spacy
+  5) scikit-learn
+  6) transformers
+  7) torch/tensorflow
+  8) sentencepiece
+  9) flask
+  10) gradio
+  
 ## ▶️ How to Run
 
 ### 🔹 Run GUI Version
